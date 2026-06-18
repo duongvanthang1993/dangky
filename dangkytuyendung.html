@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form action="/googgle.com" method="post" enctype="multipart/form-data">
+
+  <fieldset>
+
+      <legend> <h3>dang ky ung tuyen</h3></legend>
+
+      <label for="name"> ho va ten</label><br>
+      <input type="text" id="name" name="name" placeholder="nhap ten" required><br>
+
+      <label for="email"> nhap mail</label>
+      <input type="email" id="email" name="email" required><br>
+
+      <label for ="pass" > mat khau</label><br>
+      <input type="password" id="pass"name="pass" required><br>
+
+      <label for="gioithieuban">gioithieu</label>
+      <textarea name="gioithieuban" id="gioithieuban" cols="15"rows="10" placeholder="viet vao day"></textarea><br>
+
+      <label>gioi tinh</label>
+      <input type="radio" id="nam" name="gender" value="nam"><label for="nam">nam</label>
+      <input type="radio" id="nu" name="gender" value="nu"><label for="nu">nu</label><br>
+
+      <label for="sinhnhat" > ngaysinh</label>
+      <input type ="date" id="sinhnhat" name="sinhnhat">
+
+      <label for ="vitriungtuye">ungtuyen</label>
+       <select id="vitriungtuye" name="vitriungtuye">
+           <option value="quanly">quanly1</option>
+           <option value="giamdoc">giamdoc2</option>
+           <option value="truongphong">truongphong3</option>
+       </select><br>
+      <label for = "nopcv">nopcv.pdf</label>
+      <input type="file" id="nopcv" name="nopcv" accept=".pdf"><br>
+      <button type="submit" >nop</button>
+  </fieldset>
+
+</form>
+</body>
+</html>
